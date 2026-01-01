@@ -62,3 +62,12 @@ desktop.ini
 # Environment variables
 .env
 .env.local
+
+# Documentation and setup files (keep local only)
+FIXED.md
+HOW_TO_LOAD_MODEL.md
+LLAMA_CPP_INSTALL.md
+NEXT_STEPS.md
+RUN_NOW.md
+SETUP_STEPS.md
+setup.ps1
