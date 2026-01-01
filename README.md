@@ -224,12 +224,3 @@ You can customize the application by modifying:
 - **Pandas** - Data manipulation
 - **PyTorch** - GPU utilities
 
-## License
-
-This project is for educational and demonstration purposes.
-
-## Credits
-
-- UI Design inspired by Anthropic's Claude
-- Model: Qwen2.5-Coder by Alibaba Cloud
-- Built with ❤️ using Streamlit
