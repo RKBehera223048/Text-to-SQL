@@ -1,0 +1,8 @@
+streamlit==1.31.0
+llama-cpp-python==0.2.90
+huggingface-hub==0.20.3
+sqlalchemy==2.0.25
+pandas==2.2.0
+torch==2.2.0
+numpy==1.26.3
+python-dotenv==1.0.0
